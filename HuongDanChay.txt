@@ -1,0 +1,237 @@
+HUONG DAN CHAY PROJECT
+
+Ten de tai:
+Ung dung ky thuat gom nhom trong phat hien hanh vi bat thuong cua nguoi dung mang xa hoi
+
+Mon hoc: Khai pha du lieu
+Nhom: Nhom 04
+
+============================================================
+1. YEU CAU MOI TRUONG
+============================================================
+
+- Python 3.9 tro len
+- VS Code hoac terminal
+- Trinh duyet web
+- Cac thu vien trong file requirements.txt
+
+============================================================
+2. CACH MO PROJECT
+============================================================
+
+Buoc 1: Mo VS Code.
+Buoc 2: Chon File > Open Folder.
+Buoc 3: Mo thu muc Nhom04_DoAn.
+Buoc 4: Mo terminal tai thu muc goc project.
+
+Co the kiem tra terminal dang dung thu muc bang lenh:
+
+dir
+
+Neu dung thu muc, se thay cac file/thumuc nhu:
+
+README.md
+requirements.txt
+src
+app
+data
+docs
+images
+reports
+
+============================================================
+3. CAI DAT THU VIEN
+============================================================
+
+Chay lenh:
+
+pip install -r requirements.txt
+
+Neu lenh tren khong chay duoc, dung:
+
+python -m pip install -r requirements.txt
+
+Hoac tren Windows co cai Python Launcher:
+
+py -m pip install -r requirements.txt
+
+============================================================
+4. SINH DU LIEU
+============================================================
+
+Chay lenh:
+
+python src/generate_dataset.py
+
+Lenh thay the:
+
+py src/generate_dataset.py
+
+File dau ra quan trong:
+
+data/raw/social_user_behavior.csv
+
+============================================================
+5. LAM SACH VA PHAN TICH DU LIEU
+============================================================
+
+Chay lenh:
+
+python src/preprocess_data.py
+
+Lenh thay the:
+
+py src/preprocess_data.py
+
+File dau ra quan trong:
+
+data/processed/social_user_behavior_cleaned.csv
+data/processed/social_user_behavior_scaled.csv
+data/processed/descriptive_statistics.csv
+
+Mot so bieu do se duoc luu trong thu muc:
+
+images
+
+============================================================
+6. HUAN LUYEN MO HINH K-MEANS
+============================================================
+
+Chay lenh:
+
+python src/train_kmeans.py
+
+Lenh thay the:
+
+py src/train_kmeans.py
+
+File dau ra quan trong:
+
+data/processed/clustered_users.csv
+data/processed/cluster_summary.csv
+data/processed/silhouette_scores.csv
+
+Mot so bieu do ket qua se duoc luu trong thu muc:
+
+images
+
+============================================================
+7. CHAY UNG DUNG STREAMLIT
+============================================================
+
+Chay lenh:
+
+streamlit run app/streamlit_app.py
+
+Neu khong nhan lenh streamlit, dung:
+
+python -m streamlit run app/streamlit_app.py
+
+Hoac:
+
+py -m streamlit run app/streamlit_app.py
+
+Sau khi chay, trinh duyet se mo ung dung Streamlit.
+Neu trinh duyet khong tu mo, copy duong dan localhost hien trong terminal va dan vao trinh duyet.
+
+============================================================
+8. CACH SU DUNG UNG DUNG
+============================================================
+
+1. Chon dung du lieu mac dinh trong project hoac upload file CSV.
+2. Chon so cum K = 5.
+3. Nhan nut "Chay mo hinh K-Means".
+4. Xem bang ket qua phan cum.
+5. Xem cac bieu do truc quan hoa.
+6. Xem danh sach nguoi dung thuoc cum nghi ngo bat thuong.
+7. Tai file ket qua clustered_users.csv neu can.
+
+============================================================
+9. DANH SACH FILE KET QUA QUAN TRONG
+============================================================
+
+Du lieu goc:
+
+data/raw/social_user_behavior.csv
+
+Du lieu da lam sach:
+
+data/processed/social_user_behavior_cleaned.csv
+
+Ket qua phan cum:
+
+data/processed/clustered_users.csv
+
+Thong ke cum:
+
+data/processed/cluster_summary.csv
+
+Diem Silhouette:
+
+data/processed/silhouette_scores.csv
+
+Bao cao Word:
+
+reports/word/BaoCao_Nhom04_DoAn.docx
+
+Slide PowerPoint:
+
+reports/slides/Slide_Nhom04_DoAn.pptx
+
+============================================================
+10. LOI THUONG GAP VA CACH SUA
+============================================================
+
+Loi 1: Khong nhan lenh streamlit
+
+Cach sua:
+
+python -m streamlit run app/streamlit_app.py
+
+Hoac:
+
+py -m streamlit run app/streamlit_app.py
+
+Neu van loi, cai lai thu vien:
+
+python -m pip install -r requirements.txt
+
+Loi 2: Thieu thu vien
+
+Cach sua:
+
+pip install -r requirements.txt
+
+Hoac:
+
+python -m pip install -r requirements.txt
+
+Loi 3: Khong tim thay file du lieu
+
+Cach sua:
+
+- Kiem tra dang o dung thu muc goc project Nhom04_DoAn.
+- Chay lai theo dung thu tu:
+
+python src/generate_dataset.py
+python src/preprocess_data.py
+python src/train_kmeans.py
+
+Loi 4: Chay terminal sai thu muc
+
+Cach sua:
+
+- Mo terminal tai thu muc goc project.
+- Neu can, dung lenh cd de di chuyen ve thu muc project.
+
+Vi du:
+
+cd D:\Nhom04_DoAn
+
+============================================================
+11. GHI CHU
+============================================================
+
+- Du lieu trong project la du lieu mo phong, phuc vu muc dich hoc tap va demo quy trinh khai pha du lieu.
+- Cot behavior_type chi dung de mo ta hoac doi chieu ket qua, khong dung de huan luyen K-Means.
+- Khi huan luyen K-Means, cac dac trung so duoc chuan hoa bang StandardScaler.
