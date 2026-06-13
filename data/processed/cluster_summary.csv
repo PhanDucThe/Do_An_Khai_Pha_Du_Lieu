@@ -1,0 +1,6 @@
+﻿cluster,posts_per_day,likes_per_day,comments_per_day,shares_per_day,active_hours_per_day,night_activity_rate,friend_count,account_age_days,report_rate,interaction_rate,total_engagement_per_day,post_engagement_ratio,risk_score,cluster_label
+0,3.255,119.988,26.582,11.572,3.564,0.154,661.175,1681.452,0.028,63.349,158.142,63.349,0.079,Người dùng bình thường
+1,64.807,54.153,9.827,155.52,10.264,0.558,244.873,249.127,0.491,3.804,219.5,3.804,0.537,Nghi ngờ spam
+2,6.161,1208.661,184.968,108.242,6.938,0.241,5285.505,2254.301,0.015,280.328,1501.871,280.328,0.12,Người dùng tương tác cao
+3,8.031,160.847,306.684,49.439,8.395,0.458,1110.714,1105.122,0.708,92.987,516.969,92.987,0.472,Tài khoản bị report nhiều
+4,30.447,285.087,109.247,159.74,20.832,0.806,141.133,47.28,0.286,22.74,554.073,22.74,0.505,Nghi ngờ bot/tài khoản ảo
